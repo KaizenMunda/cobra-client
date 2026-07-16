@@ -1,0 +1,24 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="mg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E7CF88"/>
+      <stop offset="0.5" stop-color="#C9A04A"/>
+      <stop offset="1" stop-color="#A77F30"/>
+    </linearGradient>
+    <radialGradient id="mf" cx="0.5" cy="0.42" r="0.6">
+      <stop offset="0" stop-color="#14503E"/>
+      <stop offset="1" stop-color="#07201A"/>
+    </radialGradient>
+  </defs>
+  <circle cx="128" cy="128" r="120" fill="url(#mf)"/>
+  <circle cx="128" cy="128" r="120" fill="none" stroke="url(#mg)" stroke-width="6"/>
+  <circle cx="128" cy="128" r="106" fill="none" stroke="#C9A04A" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Stylised cobra coiled into a 'C' -->
+  <g transform="translate(128 132)">
+    <path d="M-34 54 C-64 22 -52 -34 -8 -50 C30 -64 66 -36 66 2 C66 30 46 48 20 48 C2 48 -12 36 -12 18 C-12 6 -3 -3 8 -3"
+          fill="none" stroke="url(#mg)" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="-28" cy="49" r="9.5" fill="url(#mg)"/>
+    <circle cx="-31" cy="47" r="2.6" fill="#07201A"/>
+    <path d="M8 -3 l15 -7 l-3 15 z" fill="#D95C3C"/>
+  </g>
+</svg>

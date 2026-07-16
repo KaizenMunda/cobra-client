@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# Unity generated (Cobra project)
+Cobra/[Ll]ibrary/
+Cobra/[Tt]emp/
+Cobra/[Oo]bj/
+Cobra/[Bb]uild/
+Cobra/[Bb]uilds/
+Cobra/[Ll]ogs/
+Cobra/[Uu]ser[Ss]ettings/
+Cobra/[Mm]emoryCaptures/
+Cobra/[Rr]ecordings/
+Cobra/.vs/
+Cobra/.gradle/
+Cobra/ExportedObj/
+Cobra/*.csproj
+Cobra/*.unityproj
+Cobra/*.sln
+Cobra/*.suo
+Cobra/*.tmp
+Cobra/*.user
+Cobra/*.userprefs
+Cobra/*.pidb
+Cobra/*.booproj
+Cobra/*.svd
+Cobra/*.pdb
+Cobra/*.mdb
+Cobra/*.opendb
+Cobra/*.VC.db
+Cobra/sysinfo.txt
+Cobra/crashlytics-build.properties
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

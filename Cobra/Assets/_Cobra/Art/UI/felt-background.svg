@@ -1,0 +1,19 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="feltR" cx="0.5" cy="0.42" r="0.75">
+      <stop offset="0" stop-color="#1B6B53"/>
+      <stop offset="0.55" stop-color="#0E3B2E"/>
+      <stop offset="1" stop-color="#07201A"/>
+    </radialGradient>
+    <radialGradient id="tableGlow" cx="0.5" cy="0.42" r="0.4">
+      <stop offset="0" stop-color="#1B6B53" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#1B6B53" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#feltR)"/>
+  <rect width="1080" height="1920" fill="url(#tableGlow)"/>
+  <ellipse cx="540" cy="810" rx="430" ry="430" fill="none" stroke="#C9A04A" stroke-opacity="0.18" stroke-width="3"/>
+  <ellipse cx="540" cy="810" rx="400" ry="400" fill="none" stroke="#C9A04A" stroke-opacity="0.10" stroke-width="1.5"/>
+  <rect x="14" y="14" width="1052" height="1892" rx="46" fill="none" stroke="#052017" stroke-width="20"/>
+  <rect x="30" y="30" width="1020" height="1860" rx="36" fill="none" stroke="#C9A04A" stroke-opacity="0.25" stroke-width="2"/>
+</svg>

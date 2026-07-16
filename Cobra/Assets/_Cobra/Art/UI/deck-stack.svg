@@ -1,0 +1,21 @@
+<svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dfelt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14503E"/><stop offset="1" stop-color="#0A2A20"/>
+    </linearGradient>
+    <linearGradient id="dgold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E7CF88"/><stop offset="1" stop-color="#A77F30"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <rect x="34" y="40" width="104" height="118" rx="10" fill="#052017" opacity="0.5"/>
+    <rect x="30" y="34" width="104" height="118" rx="10" fill="#FAF5E6"/>
+    <rect x="30" y="34" width="104" height="118" rx="10" fill="url(#dfelt)" transform="translate(3 3) scale(0.94)" />
+    <rect x="26" y="28" width="104" height="118" rx="10" fill="#FAF5E6"/>
+    <rect x="33" y="35" width="90" height="104" rx="7" fill="url(#dfelt)"/>
+    <rect x="39" y="41" width="78" height="92" rx="5" fill="none" stroke="url(#dgold)" stroke-width="1.5"/>
+    <circle cx="78" cy="87" r="20" fill="#07201A" stroke="url(#dgold)" stroke-width="1.5"/>
+    <path d="M70 96 C64 88 67 78 76 75 C84 72 92 77 92 84 C92 89 87 92 82 92 C79 92 77 90 77 87"
+          fill="none" stroke="url(#dgold)" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+</svg>

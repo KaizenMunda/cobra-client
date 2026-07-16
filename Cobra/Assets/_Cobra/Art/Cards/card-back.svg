@@ -1,0 +1,29 @@
+<svg width="240" height="336" viewBox="0 0 240 336" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="felt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14503E"/>
+      <stop offset="1" stop-color="#0A2A20"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E7CF88"/>
+      <stop offset="0.5" stop-color="#C9A04A"/>
+      <stop offset="1" stop-color="#A77F30"/>
+    </linearGradient>
+    <pattern id="lattice" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="translate(12 12)">
+      <path d="M12 0 L24 12 L12 24 L0 12 Z" fill="none" stroke="#C9A04A" stroke-opacity="0.28" stroke-width="1"/>
+      <circle cx="12" cy="12" r="1.5" fill="#E7CF88" fill-opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect x="2" y="2" width="236" height="332" rx="18" fill="#FAF5E6"/>
+  <rect x="9" y="9" width="222" height="318" rx="13" fill="url(#felt)"/>
+  <rect x="9" y="9" width="222" height="318" rx="13" fill="url(#lattice)"/>
+  <rect x="16" y="16" width="208" height="304" rx="9" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <g transform="translate(120 168)">
+    <circle r="46" fill="#07201A" stroke="url(#gold)" stroke-width="2.5"/>
+    <circle r="38" fill="none" stroke="#C9A04A" stroke-opacity="0.4" stroke-width="1"/>
+    <path d="M-14 22 C-24 8 -20 -10 -6 -16 C6 -21 20 -14 20 -2 C20 8 12 14 4 14 C-2 14 -6 10 -6 4 C-6 0 -3 -3 1 -3"
+          fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="-11" cy="20" r="3.5" fill="#E7CF88"/>
+    <path d="M1 -3 l6 -3 l-1 6 z" fill="#D95C3C"/>
+  </g>
+</svg>

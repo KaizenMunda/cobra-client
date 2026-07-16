@@ -1,0 +1,11 @@
+<svg width="160" height="160" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="tiGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.6" stop-color="#4AD67A" stop-opacity="0"/>
+      <stop offset="1" stop-color="#4AD67A" stop-opacity="0.45"/>
+    </radialGradient>
+  </defs>
+  <circle cx="80" cy="80" r="78" fill="url(#tiGlow)"/>
+  <circle cx="80" cy="80" r="66" fill="none" stroke="#4AD67A" stroke-width="4"/>
+  <circle cx="80" cy="80" r="66" fill="none" stroke="#E7CF88" stroke-opacity="0.5" stroke-width="1.5"/>
+</svg>
